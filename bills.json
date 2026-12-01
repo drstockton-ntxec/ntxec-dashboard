@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-12-01",
  "preview": false,
  "bills": [
   {
@@ -4124,6 +4124,83 @@
    "st": "introduced",
    "f": "2026-11-24",
    "l": "2026-11-24",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4077765,
+   "b": "HB 1297",
+   "s": "90R",
+   "c": "Relating to a school security volunteer program for public schools in certain counties.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4077768,
+   "b": "HB 1300",
+   "s": "90R",
+   "c": "Relating to the adjustment of the average daily attendance of a school district due to unsafe conditions.",
+   "a": [
+    "School Finance",
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4077769,
+   "b": "HB 1301",
+   "s": "90R",
+   "c": "Relating to mental health first aid training for certain school district volunteers.",
+   "a": [
+    "Student Health & Discipline"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4077770,
+   "b": "HB 1302",
+   "s": "90R",
+   "c": "Relating to emergency response management training for certain administrators and security personnel at public schools.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4077772,
+   "b": "HB 1304",
+   "s": "90R",
+   "c": "Relating to voter approval of certain contracts by a school district with a private entity.",
+   "a": [
+    "Governance & Local Control",
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-11-30",
+   "l": "2026-11-30",
    "la": "Filed",
    "sm": false
   },
