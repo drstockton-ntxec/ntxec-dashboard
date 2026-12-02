@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "preview": false,
  "bills": [
   {
@@ -1821,6 +1821,21 @@
    "c": "Relating to the ineligibility of certain data centers for state and local economic development incentives.",
    "a": [
     "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-11-09",
+   "l": "2026-11-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4075187,
+   "b": "HB 734",
+   "s": "90R",
+   "c": "Relating to the public disclosure of local economic development agreements involving data centers.",
+   "a": [
+    "Operations & Business"
    ],
    "i": "",
    "st": "introduced",
@@ -4143,6 +4158,22 @@
    "sm": false
   },
   {
+   "id": 4077767,
+   "b": "HB 1299",
+   "s": "90R",
+   "c": "Relating to training and credentialing requirements for certain emergency management coordinators and officers of this state or a political subdivision of this state who have emergency management responsibilities.",
+   "a": [
+    "Governance & Local Control",
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4077768,
    "b": "HB 1300",
    "s": "90R",
@@ -4194,6 +4225,7 @@
    "s": "90R",
    "c": "Relating to voter approval of certain contracts by a school district with a private entity.",
    "a": [
+    "Bonds, Elections & Debt",
     "Governance & Local Control",
     "Operations & Business"
    ],
@@ -4201,6 +4233,113 @@
    "st": "introduced",
    "f": "2026-11-30",
    "l": "2026-11-30",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4077824,
+   "b": "HB 1307",
+   "s": "90R",
+   "c": "Relating to the disclosure of citizenship of a candidate for public office.",
+   "a": [
+    "Bonds, Elections & Debt"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4077897,
+   "b": "HB 1309",
+   "s": "90R",
+   "c": "Relating to the establishment of a paid parental leave program administered by the Texas Workforce Commission; imposing an employer contribution.",
+   "a": [
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4078103,
+   "b": "HB 1311",
+   "s": "90R",
+   "c": "Relating to the admission to public schools of children unlawfully present in the United States and the eligibility of those children for the benefits of the available school fund and Foundation School Program.",
+   "a": [
+    "School Finance",
+    "Student Health & Discipline"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4078196,
+   "b": "HB 1312",
+   "s": "90R",
+   "c": "Relating to an exemption from ad valorem taxation of a portion of the appraised value of a property other than a residence homestead that is the primary residence of an adult who has an intellectual or developmental disability and who must be related to the owner or trustee of the property within a certain degree by consanguinity.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4078207,
+   "b": "HB 1313",
+   "s": "90R",
+   "c": "Relating to the offering of certain high school courses for which students may earn college credit.",
+   "a": [
+    "Curriculum & Instruction"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4078271,
+   "b": "HB 1318",
+   "s": "90R",
+   "c": "Relating to the eligibility of land for appraisal for ad valorem tax purposes as qualified open-space land on the basis of its use as an urban farm.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4078293,
+   "b": "HB 1322",
+   "s": "90R",
+   "c": "Relating to a local option exemption from ad valorem taxation by a taxing unit of all or part of the appraised value of the residence homestead of a peace officer employed by the taxing unit or a state law enforcement agency.",
+   "a": [
+    "Property Taxes",
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-01",
+   "l": "2026-12-01",
    "la": "Filed",
    "sm": false
   },
@@ -4510,6 +4649,52 @@
    "st": "introduced",
    "f": "2026-11-17",
    "l": "2026-11-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4077742,
+   "b": "HJR 80",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment to allow a member of the legislature to be employed as a teacher or first responder by a governmental entity while holding legislative office.",
+   "a": [
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-11-30",
+   "l": "2026-11-30",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4078168,
+   "b": "HJR 81",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment to authorize the legislature to provide for an exemption from ad valorem taxation of a portion of the market value of a property that is the primary residence of an adult who has an intellectual or developmental disability and who must be related to the owner or trustee of the property within a certain degree by consanguinity.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4078294,
+   "b": "HJR 82",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment authorizing a local option exemption from ad valorem taxation by a political subdivision of all or part of the appraised value of the residence homestead of a peace officer employed by the political subdivision or a state law enforcement agency.",
+   "a": [
+    "Property Taxes",
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-01",
+   "l": "2026-12-01",
    "la": "Filed",
    "sm": false
   },
