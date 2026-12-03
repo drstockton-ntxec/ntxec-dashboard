@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "preview": false,
  "bills": [
   {
@@ -4328,6 +4328,21 @@
    "sm": false
   },
   {
+   "id": 4078278,
+   "b": "HB 1320",
+   "s": "90R",
+   "c": "Relating to the effect of a disaster on the calculation of the voter-approval tax rate for a taxing unit that is located in a large federally declared disaster area.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-01",
+   "l": "2026-12-01",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4078293,
    "b": "HB 1322",
    "s": "90R",
@@ -4340,6 +4355,96 @@
    "st": "introduced",
    "f": "2026-12-01",
    "l": "2026-12-01",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4078975,
+   "b": "HB 1326",
+   "s": "90R",
+   "c": "Relating to the implementation of rules adopted by the commissioner of education or the Texas Education Agency that affect methods or procedures for administering public school accountability.",
+   "a": [
+    "Accountability & Assessment"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4116080,
+   "b": "HB 1331",
+   "s": "90R",
+   "c": "Relating to the entitlement to benefits for chaplains employed by certain fire departments, police departments, and other law enforcement agencies.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4126896,
+   "b": "HB 1339",
+   "s": "90R",
+   "c": "Relating to automatic license plate readers and automatic license plate reader data used or accessed by or in association with law enforcement agencies.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4126913,
+   "b": "HB 1343",
+   "s": "90R",
+   "c": "Relating to the establishment of community-based learning centers to serve primary and secondary school students.",
+   "a": [
+    "Student Health & Discipline"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4126925,
+   "b": "HB 1344",
+   "s": "90R",
+   "c": "Relating to the continued ad valorem tax exemption of certain multifamily residential developments owned or controlled by housing finance corporations.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-02",
+   "l": "2026-12-02",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4126943,
+   "b": "HB 1361",
+   "s": "90R",
+   "c": "Relating to the use of average enrollment for purposes of the public school finance system.",
+   "a": [
+    "School Finance"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-02",
+   "l": "2026-12-02",
    "la": "Filed",
    "sm": false
   },
