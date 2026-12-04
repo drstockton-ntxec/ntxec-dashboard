@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "preview": false,
  "bills": [
   {
@@ -4449,6 +4449,21 @@
    "sm": false
   },
   {
+   "id": 4127081,
+   "b": "HB 1367",
+   "s": "90R",
+   "c": "Relating to an adjustment in the amount of the basic allotment to reflect inflation.",
+   "a": [
+    "School Finance"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-03",
+   "l": "2026-12-03",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4075345,
    "b": "HJR 23",
    "s": "90R",
@@ -6006,6 +6021,51 @@
    "st": "introduced",
    "f": "2026-11-23",
    "l": "2026-11-23",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4127193,
+   "b": "SB 480",
+   "s": "90R",
+   "c": "Relating to the establishment of a paid parental leave program administered by the Texas Workforce Commission; imposing an employer contribution.",
+   "a": [
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-03",
+   "l": "2026-12-03",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4127195,
+   "b": "SB 482",
+   "s": "90R",
+   "c": "Relating to the costs of providing a conservator to oversee the operations of a school district and compensation for a superintendent appointed by the commissioner of education to a school district governed by a board of managers.",
+   "a": [
+    "Accountability & Assessment"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-03",
+   "l": "2026-12-03",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4127197,
+   "b": "SB 484",
+   "s": "90R",
+   "c": "Relating to the basic allotment under the Foundation School Program, including an adjustment in that amount to reflect inflation.",
+   "a": [
+    "School Finance"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-03",
+   "l": "2026-12-03",
    "la": "Filed",
    "sm": false
   },
