@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Custom element test page</title>
+<style>
+body{margin:0;font:16px Georgia,serif;color:#222;background:#f4f1ea}
+.site-head,.site-foot{background:#0B2447;color:#fff;padding:24px}
+.site-body{max-width:1180px;margin:0 auto;padding:24px}
+h1{font-size:28px}
+</style>
+</head>
+<body>
+<!-- A stand-in for a Wix page: page styles here should not change the dashboard, and the footer should move down as the dashboard grows. -->
+<header class="site-head">Stand-in site header</header>
+<main class="site-body">
+  <h1>90th Legislative Session</h1>
+  <p>Text above the dashboard.</p>
+  <ntxec-dashboard></ntxec-dashboard>
+  <p id="after">Text below the dashboard.</p>
+</main>
+<footer class="site-foot" id="site-foot">Stand-in site footer</footer>
+<script src="wix-element.js"></script>
+</body>
+</html>

@@ -11,6 +11,9 @@ One education bill dashboard for the 90th Texas Legislature, shared by NTXEC and
 | `districts.json` | One entry per district: name, logo, colors. `ntxec` is the default. |
 | `embed.js` | Optional helper that sizes the iframe to fit the dashboard. |
 | `embed-test.html` | A stand-in district page for testing the embed. |
+| `wix-element.js` | The dashboard as a custom element, `<ntxec-dashboard>`, for Wix pages. Built from `index.html`. |
+| `element-test.html` | A stand-in page for testing the custom element. |
+| `tools/build_element.py` | Rebuilds `wix-element.js` after `index.html` changes. |
 | `tools/validate.py` | Checks the data and district colors. Run before every publish. |
 
 ## Links
@@ -37,6 +40,15 @@ Replace `mesquite` with the district's code.
 ```
 
 If the district's website does not allow scripts, the iframe line alone still works. The dashboard then scrolls inside its frame.
+
+## Custom element for Wix pages
+
+`wix-element.js` draws the dashboard directly on the page instead of in an iframe, so the page grows with it and needs no fixed height. In the Wix Editor: Add Elements, Embed Code, Custom Element, Choose Source, Server URL.
+
+- Server URL: `https://dashboard.ntxec.org/wix-element.js`
+- Tag name: `ntxec-dashboard`
+
+It reads the same `bills.json`, so data refreshes need no rebuild. After any change to `index.html`, run `python3 tools/build_element.py` and commit `wix-element.js` with it (`python3 tools/build_element.py --check` reports whether it is current).
 
 ## Adding a district
 
