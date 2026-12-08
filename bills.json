@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-08",
  "preview": false,
  "bills": [
   {
@@ -4464,6 +4464,51 @@
    "sm": false
   },
   {
+   "id": 4285377,
+   "b": "HB 1387",
+   "s": "90R",
+   "c": "Relating to the model training curriculum for school district peace officers and school resource officers.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-07",
+   "l": "2026-12-07",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4285378,
+   "b": "HB 1388",
+   "s": "90R",
+   "c": "Relating to the timelines required for a school district's grievance policy.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-07",
+   "l": "2026-12-07",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4285567,
+   "b": "HB 1397",
+   "s": "90R",
+   "c": "Relating to the ammunition used by school marshals and to the authority of a school marshal to serve as an armed security officer at a public school.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-07",
+   "l": "2026-12-07",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4075345,
    "b": "HJR 23",
    "s": "90R",
@@ -4815,6 +4860,21 @@
    "st": "introduced",
    "f": "2026-12-01",
    "l": "2026-12-01",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4285581,
+   "b": "HJR 85",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment providing that a residence homestead is not subject to seizure or sale for delinquent ad valorem taxes.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-07",
+   "l": "2026-12-07",
    "la": "Filed",
    "sm": false
   },
