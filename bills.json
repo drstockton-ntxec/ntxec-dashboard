@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "preview": false,
  "bills": [
   {
@@ -4509,6 +4509,51 @@
    "sm": false
   },
   {
+   "id": 4285834,
+   "b": "HB 1408",
+   "s": "90R",
+   "c": "Relating to a limitation on increases in the appraised value of real property for ad valorem tax purposes.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4285886,
+   "b": "HB 1417",
+   "s": "90R",
+   "c": "Relating to notice of a meeting held under the open meetings law.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4285887,
+   "b": "HB 1418",
+   "s": "90R",
+   "c": "Relating to the posting of and information included in the proposed budget of certain governmental entities.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-08",
+   "l": "2026-12-08",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4075345,
    "b": "HJR 23",
    "s": "90R",
@@ -4875,6 +4920,21 @@
    "st": "introduced",
    "f": "2026-12-07",
    "l": "2026-12-07",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4285835,
+   "b": "HJR 86",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property for ad valorem tax purposes.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-08",
+   "l": "2026-12-08",
    "la": "Filed",
    "sm": false
   },
