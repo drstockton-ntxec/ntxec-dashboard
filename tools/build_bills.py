@@ -37,7 +37,8 @@ pull.json lives in the scratchpad, never in the repo.
      Then run tools/validate.py --previous-count <old count> before committing.
 
 Exit code 3 from plan or build means there are no 90th session bills yet: leave the
-preview bills.json in place and stop.
+preview bills.json in place and stop. Once bills.json holds 90th session bills, an empty
+pull is an error (exit code 1).
 """
 import json
 import re
@@ -47,7 +48,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BILLS = ROOT / "bills.json"
-SAVED = re.compile(r"Full output saved to: (\S+\.(?:txt|json))")
+# The two ways a stub names its file: a result too large for the record, and a call made
+# with _save_result_to_file.
+SAVED = re.compile(r"(?:Full output saved to:|characters\) written to) (\S+\.(?:txt|json))")
 
 # USLege track name (without " (90)") -> dashboard policy area
 TRACK_AREAS = {
@@ -70,8 +73,8 @@ SPECIAL = {"FirstSpecial": "1", "SecondSpecial": "2", "ThirdSpecial": "3", "Four
 
 
 def _full(text):
-    """A large tool result is kept out of the session record, which then holds a short
-    "<persisted-output>" stub naming the file under tool-results/ that has it."""
+    """A large or saved-to-file tool result is kept out of the session record, which then holds
+    a short "<persisted-output>" stub naming the file under tool-results/ that has it."""
     m = SAVED.search(text) if "<persisted-output>" in text else None
     if m:
         f = Path(m.group(1))
@@ -109,6 +112,8 @@ def record_payloads(session_file, key):
         for text in _results(rec):
             if f'"{key}"' not in text:
                 continue
+            if text.startswith("<persisted-output>"):  # a stub _full could not resolve
+                sys.exit(f"A saved result holding '{key}' could not be read from its file:\n{text[:300]}")
             try:
                 d = json.loads(text)
             except ValueError:
@@ -150,6 +155,13 @@ def previous():
     return {str(b["id"]): b for b in data["bills"] if "id" in b}
 
 
+def check_empty(prev):
+    """An empty pull is expected only before bills.json holds any 90th session bills."""
+    if prev:
+        sys.exit(f"No bills were read, but bills.json holds {len(prev)} 90th session bills. "
+                 "Check the track results and the tracks step. bills.json left as is.")
+
+
 def session_code(legislature, session_type):
     if session_type == "Regular":
         return f"{legislature}R"
@@ -161,6 +173,7 @@ def session_code(legislature, session_type):
 def plan(pull):
     cur, prev = merge_tracks(pull), previous()
     if not cur:
+        check_empty(prev)
         print(json.dumps({"bill_count": 0, "note": "No 90th session bills yet. Leave bills.json as is."}))
         sys.exit(3)
     lookup, summary_check = [], []
@@ -204,7 +217,7 @@ def tracks(session_file, out_file):
                                          indent=1, ensure_ascii=False))
     print(json.dumps({name: len(v) for name, v in out.items()}))
     absent = [t + " (90)" for t in TRACK_AREAS if t + " (90)" not in out]
-    if out and absent:
+    if absent:
         print(f"Warning: no bills read for {absent}. Fine if those tracks are empty; "
               "otherwise call get-track-bills for them and rerun.", file=sys.stderr)
 
@@ -239,6 +252,7 @@ def lookups(pull_file, portal_files):
 def build(pull):
     cur, prev = merge_tracks(pull), previous()
     if not cur:
+        check_empty(prev)
         print("No 90th session bills yet. bills.json left as is.")
         sys.exit(3)
     lookups = pull.get("lookups", {})
