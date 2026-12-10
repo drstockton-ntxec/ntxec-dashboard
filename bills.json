@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "preview": false,
  "bills": [
   {
@@ -4554,6 +4554,96 @@
    "sm": false
   },
   {
+   "id": 4286031,
+   "b": "HB 1422",
+   "s": "90R",
+   "c": "Relating to eligibility for the exemption from ad valorem taxation of the residence homestead of the surviving spouse of certain first responders.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286033,
+   "b": "HB 1423",
+   "s": "90R",
+   "c": "Relating to the use of federal crime gun intelligence resources by law enforcement agencies.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286042,
+   "b": "HB 1425",
+   "s": "90R",
+   "c": "Relating to accountability interventions for certain school districts with low-performing campuses.",
+   "a": [
+    "Accountability & Assessment"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286084,
+   "b": "HB 1427",
+   "s": "90R",
+   "c": "Relating to the requirements for hearings and meetings conducted by the University Interscholastic League.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286085,
+   "b": "HB 1428",
+   "s": "90R",
+   "c": "Relating to the functions and duties of the University Interscholastic League.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286086,
+   "b": "HB 1429",
+   "s": "90R",
+   "c": "Relating to the administration of the University Interscholastic League.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4075345,
    "b": "HJR 23",
    "s": "90R",
@@ -4935,6 +5025,21 @@
    "st": "introduced",
    "f": "2026-12-08",
    "l": "2026-12-08",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286087,
+   "b": "HJR 87",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment to authorize the legislature to provide for an exemption from ad valorem taxation of the amount of the market value of residential real property that arises from the installation in the property of certain energy efficiency-related improvements.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
    "la": "Filed",
    "sm": false
   },
@@ -6186,6 +6291,127 @@
    "st": "introduced",
    "f": "2026-12-03",
    "l": "2026-12-03",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286093,
+   "b": "SB 492",
+   "s": "90R",
+   "c": "Relating to designating English as the official language of this state.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286102,
+   "b": "SB 495",
+   "s": "90R",
+   "c": "Relating to requiring certain state contractors, political subdivisions of this state, and private employers to participate in the federal electronic verification of employment authorization program, or E-verify, and authorizing the suspension or revocation of certain licenses held by private employers for certain conduct in relation to the employment of persons not lawfully present.",
+   "a": [
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286096,
+   "b": "SB 496",
+   "s": "90R",
+   "c": "Relating to reporting by school districts regarding special education legal proceedings in which a certain amount of legal fees has been incurred by the district.",
+   "a": [
+    "Special Populations"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286097,
+   "b": "SB 497",
+   "s": "90R",
+   "c": "Relating to the carrying of concealed handguns by handgun license holders on the campus of a school district or open-enrollment charter school.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286098,
+   "b": "SB 498",
+   "s": "90R",
+   "c": "Relating to the provision of certain benefits and services to persons not lawfully present in the United States.",
+   "a": [
+    "School Finance",
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286103,
+   "b": "SB 501",
+   "s": "90R",
+   "c": "Relating to studies or surveys on children's sexual behavior conducted at or by a public primary or secondary school, a public institution of higher education, a prescription drug manufacturer, a research entity, or another person; creating criminal offenses; imposing civil penalties.",
+   "a": [
+    "Student Health & Discipline"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286115,
+   "b": "SB 507",
+   "s": "90R",
+   "c": "Relating to the right of a member of the public to address a governmental body at an open meeting of the body.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4286119,
+   "b": "SB 511",
+   "s": "90R",
+   "c": "Relating to a prohibition on financial incentives offered by this state and its political subdivisions with respect to certain renewable energy facilities.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-09",
+   "l": "2026-12-09",
    "la": "Filed",
    "sm": false
   },
