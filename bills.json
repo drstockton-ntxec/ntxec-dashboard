@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "preview": false,
  "bills": [
   {
@@ -163,7 +163,7 @@
     "School Finance",
     "Property Taxes"
    ],
-   "i": "Medium",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -500,7 +500,7 @@
     "Curriculum & Instruction",
     "Special Populations"
    ],
-   "i": "Medium",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -928,7 +928,7 @@
    "a": [
     "Operations & Business"
    ],
-   "i": "Medium",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -943,7 +943,7 @@
    "a": [
     "Operations & Business"
    ],
-   "i": "Medium",
+   "i": "High",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -1548,7 +1548,7 @@
     "Educator Workforce",
     "Student Health & Discipline"
    ],
-   "i": "Medium",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -6543,7 +6543,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-10",
    "l": "2026-12-10",
