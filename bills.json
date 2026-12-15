@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "preview": false,
  "bills": [
   {
@@ -1897,7 +1897,7 @@
    "a": [
     "School Finance"
    ],
-   "i": "Medium",
+   "i": "High",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -2175,7 +2175,7 @@
    "a": [
     "Student Health & Discipline"
    ],
-   "i": "Medium",
+   "i": "High",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -2346,7 +2346,7 @@
     "Governance & Local Control",
     "Operations & Business"
    ],
-   "i": "Medium",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -4764,6 +4764,66 @@
    "sm": false
   },
   {
+   "id": 4290001,
+   "b": "HB 1479",
+   "s": "90R",
+   "c": "Relating to the system for appraising property for ad valorem tax and school finance purposes.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-14",
+   "l": "2026-12-14",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4290003,
+   "b": "HB 1481",
+   "s": "90R",
+   "c": "Relating to the length of time that the notice of certain meetings held by a governmental body must be posted under the open meetings law.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-14",
+   "l": "2026-12-14",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4290110,
+   "b": "HB 1488",
+   "s": "90R",
+   "c": "Relating to the management, operation, and contract authority of open-enrollment charter schools.",
+   "a": [
+    "School Choice & Charters"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-14",
+   "l": "2026-12-14",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4290795,
+   "b": "HB 1490",
+   "s": "90R",
+   "c": "Relating to the employment of certain peace officers, detention officers, county jailers, or firefighters who are injured in the course and scope of duty.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-14",
+   "l": "2026-12-14",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4075345,
    "b": "HJR 23",
    "s": "90R",
@@ -5160,6 +5220,21 @@
    "st": "introduced",
    "f": "2026-12-09",
    "l": "2026-12-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4290004,
+   "b": "HJR 88",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment to authorize the legislature to provide that the appraised value of a parcel of single-family residential real property for ad valorem tax purposes for the first tax year in which the owner owns the property on January 1 is the market value of the property and that, if the owner purchased the property, the purchase price of the property is considered to be the market value of the property for that tax year and to limit increases in the appraised value of the property for subsequent tax years based on the inflation and population growth rates.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-14",
+   "l": "2026-12-14",
    "la": "Filed",
    "sm": false
   },
