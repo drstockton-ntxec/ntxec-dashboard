@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "preview": false,
  "bills": [
   {
@@ -2803,7 +2803,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "Medium",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -3050,7 +3050,7 @@
     "Curriculum & Instruction",
     "Special Populations"
    ],
-   "i": "Medium",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -3111,7 +3111,7 @@
    "a": [
     "Operations & Business"
    ],
-   "i": "Medium",
+   "i": "High",
    "st": "introduced",
    "f": "2026-11-10",
    "l": "2026-11-10",
@@ -3569,7 +3569,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "Medium",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-11-12",
    "l": "2026-11-12",
@@ -3829,7 +3829,7 @@
     "Educator Workforce",
     "Student Health & Discipline"
    ],
-   "i": "Medium",
+   "i": "High",
    "st": "introduced",
    "f": "2026-11-16",
    "l": "2026-11-16",
@@ -4771,7 +4771,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-14",
    "l": "2026-12-14",
@@ -4786,7 +4786,7 @@
    "a": [
     "Governance & Local Control"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-14",
    "l": "2026-12-14",
@@ -4801,7 +4801,7 @@
    "a": [
     "School Choice & Charters"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-14",
    "l": "2026-12-14",
@@ -4816,7 +4816,7 @@
    "a": [
     "School Safety"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-14",
    "l": "2026-12-14",
@@ -5231,7 +5231,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-14",
    "l": "2026-12-14",
@@ -6622,6 +6622,22 @@
    "st": "introduced",
    "f": "2026-12-10",
    "l": "2026-12-10",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4305359,
+   "b": "SB 527",
+   "s": "90R",
+   "c": "Relating to the preparing and retaining educators through partnership program allotment under the Foundation School Program.",
+   "a": [
+    "School Finance",
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-15",
+   "l": "2026-12-15",
    "la": "Filed",
    "sm": false
   },
