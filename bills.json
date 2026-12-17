@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "preview": false,
  "bills": [
   {
@@ -4636,7 +4636,7 @@
    "a": [
     "Governance & Local Control"
    ],
-   "i": "Medium",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-09",
    "l": "2026-12-09",
@@ -4820,6 +4820,36 @@
    "st": "introduced",
    "f": "2026-12-14",
    "l": "2026-12-14",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4340476,
+   "b": "HB 1508",
+   "s": "90R",
+   "c": "Relating to the use of corporal punishment in public schools.",
+   "a": [
+    "Student Health & Discipline"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-16",
+   "l": "2026-12-16",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4340665,
+   "b": "HB 1518",
+   "s": "90R",
+   "c": "Relating to the repeal of an exemption for learning pods from certain local governmental regulations.",
+   "a": [
+    "School Choice & Charters"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-16",
+   "l": "2026-12-16",
    "la": "Filed",
    "sm": false
   },
@@ -5397,7 +5427,7 @@
    "a": [
     "Special Populations"
    ],
-   "i": "Medium",
+   "i": "High",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -6634,7 +6664,7 @@
     "School Finance",
     "Educator Workforce"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-15",
    "l": "2026-12-15",
