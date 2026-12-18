@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "preview": false,
  "bills": [
   {
@@ -4764,6 +4764,82 @@
    "sm": false
   },
   {
+   "id": 4289596,
+   "b": "HB 1460",
+   "s": "90R",
+   "c": "Relating to excused absences from public school for medical reasons and emergencies acceptable under school policy.",
+   "a": [
+    "Student Health & Discipline"
+   ],
+   "i": "Medium",
+   "st": "introduced",
+   "f": "2026-12-11",
+   "l": "2026-12-11",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4289597,
+   "b": "HB 1461",
+   "s": "90R",
+   "c": "Relating to the applicability of public school reporting requirements to education service providers participating in the education savings account program.",
+   "a": [
+    "School Choice & Charters"
+   ],
+   "i": "Low",
+   "st": "introduced",
+   "f": "2026-12-11",
+   "l": "2026-12-11",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4289617,
+   "b": "HB 1465",
+   "s": "90R",
+   "c": "Relating to procedures regarding hearings and meetings held by or involving the University Interscholastic League.",
+   "a": [
+    "Student Health & Discipline"
+   ],
+   "i": "Medium",
+   "st": "introduced",
+   "f": "2026-12-11",
+   "l": "2026-12-11",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4289667,
+   "b": "HB 1468",
+   "s": "90R",
+   "c": "Relating to reducing school district maintenance and operations ad valorem taxes through the use of certain surplus state revenue.",
+   "a": [
+    "School Finance",
+    "Property Taxes"
+   ],
+   "i": "Medium",
+   "st": "introduced",
+   "f": "2026-12-11",
+   "l": "2026-12-11",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4289668,
+   "b": "HB 1469",
+   "s": "90R",
+   "c": "Relating to the use by a political subdivision of public funds for lobbying and certain other activities.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "High",
+   "st": "introduced",
+   "f": "2026-12-11",
+   "l": "2026-12-11",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4290001,
    "b": "HB 1479",
    "s": "90R",
@@ -4831,7 +4907,7 @@
    "a": [
     "Student Health & Discipline"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-16",
    "l": "2026-12-16",
@@ -4846,10 +4922,40 @@
    "a": [
     "School Choice & Charters"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-16",
    "l": "2026-12-16",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341378,
+   "b": "HB 1528",
+   "s": "90R",
+   "c": "Relating to the calculation of average daily attendance for purposes of the Foundation School Program.",
+   "a": [
+    "School Finance"
+   ],
+   "i": "High",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341496,
+   "b": "HB 1536",
+   "s": "90R",
+   "c": "Relating to a limitation on increases in the appraised value of certain real property other than a residence homestead for ad valorem tax purposes.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "Medium",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
    "la": "Filed",
    "sm": false
   },
@@ -5269,6 +5375,21 @@
    "sm": false
   },
   {
+   "id": 4341497,
+   "b": "HJR 91",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property other than a residence homestead for ad valorem tax purposes.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "Medium",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4074442,
    "b": "SB 36",
    "s": "90R",
@@ -5518,7 +5639,7 @@
    "a": [
     "Student Health & Discipline"
    ],
-   "i": "Medium",
+   "i": "High",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -5655,7 +5776,7 @@
     "Curriculum & Instruction",
     "Special Populations"
    ],
-   "i": "Medium",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -6194,7 +6315,7 @@
     "Accountability & Assessment",
     "Operations & Business"
    ],
-   "i": "Medium",
+   "i": "High",
    "st": "introduced",
    "f": "2026-11-18",
    "l": "2026-11-18",
@@ -6362,7 +6483,7 @@
     "Governance & Local Control",
     "Accountability & Assessment"
    ],
-   "i": "Medium",
+   "i": "High",
    "st": "introduced",
    "f": "2026-11-20",
    "l": "2026-11-20",
@@ -6527,7 +6648,7 @@
    "a": [
     "Governance & Local Control"
    ],
-   "i": "Medium",
+   "i": "High",
    "st": "introduced",
    "f": "2026-12-09",
    "l": "2026-12-09",
@@ -6672,6 +6793,157 @@
    "sm": false
   },
   {
+   "id": 4341189,
+   "b": "SB 534",
+   "s": "90R",
+   "c": "Relating to training for peace officers on interacting with persons with autism spectrum disorder.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341424,
+   "b": "SB 536",
+   "s": "90R",
+   "c": "Relating to the number of individuals for which a school district may receive preparing and retaining educators through partnership program allotments under the Foundation School Program.",
+   "a": [
+    "School Finance",
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341500,
+   "b": "SB 537",
+   "s": "90R",
+   "c": "Relating to the repeal of the limit on the maximum amount of the local option residence homestead exemption from ad valorem taxation by a taxing unit.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341495,
+   "b": "SB 545",
+   "s": "90R",
+   "c": "Relating to audio requirements for the live broadcast and archived recording of a governmental entity's open meeting.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341525,
+   "b": "SB 548",
+   "s": "90R",
+   "c": "Relating to additional requirements for individualized education programs developed for children with autism, including notice to the child's parent regarding those requirements.",
+   "a": [
+    "Special Populations"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341528,
+   "b": "SB 551",
+   "s": "90R",
+   "c": "Relating to personal leave for wellness provided for school district employees.",
+   "a": [
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341540,
+   "b": "SB 563",
+   "s": "90R",
+   "c": "Relating to an interim study by the State Office of Risk Management regarding property and casualty insurance costs incurred by public schools.",
+   "a": [
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341541,
+   "b": "SB 564",
+   "s": "90R",
+   "c": "Relating to personal leave provided for a classroom teacher to testify at a public hearing.",
+   "a": [
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341593,
+   "b": "SB 582",
+   "s": "90R",
+   "c": "Relating to a requirement that a person provide or contribute to the cost of child care for the person's employees in order to be eligible to receive a limitation on the taxable value of the person's property for school district maintenance and operations ad valorem tax purposes.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341599,
+   "b": "SB 591",
+   "s": "90R",
+   "c": "Relating to the continuation of a limitation on increases in the appraised value of a residence homestead for ad valorem tax purposes if the property is acquired by and qualifies as the homestead of an heir of the owner or the owner's spouse or surviving spouse.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4075713,
    "b": "SJR 14",
    "s": "90R",
@@ -6683,6 +6955,36 @@
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341505,
+   "b": "SJR 18",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment to repeal the limit on the maximum amount of the local option residence homestead exemption from ad valorem taxation by a political subdivision.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4341610,
+   "b": "SJR 19",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment to authorize the legislature to provide for the continuation of a limitation on the maximum appraised value of a residence homestead for ad valorem tax purposes if the property is acquired by and qualifies as the homestead of an heir of the owner or the owner's spouse or surviving spouse.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-17",
+   "l": "2026-12-17",
    "la": "Filed",
    "sm": false
   }
