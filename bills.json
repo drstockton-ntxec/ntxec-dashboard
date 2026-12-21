@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-21",
  "preview": false,
  "bills": [
   {
@@ -25,7 +25,7 @@
    "a": [
     "Governance & Local Control"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -546,7 +546,7 @@
    "a": [
     "Special Populations"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -637,7 +637,7 @@
    "a": [
     "Student Health & Discipline"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -652,7 +652,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -852,7 +852,7 @@
    "a": [
     "School Finance"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -883,7 +883,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -1019,7 +1019,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -1247,7 +1247,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -1487,7 +1487,7 @@
    "a": [
     "Curriculum & Instruction"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -1686,7 +1686,7 @@
    "a": [
     "School Choice & Charters"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -1761,7 +1761,7 @@
    "a": [
     "School Finance"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -2022,7 +2022,7 @@
    "a": [
     "School Safety"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -2191,7 +2191,7 @@
     "School Finance",
     "Property Taxes"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -6800,7 +6800,7 @@
    "a": [
     "School Safety"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6816,7 +6816,7 @@
     "School Finance",
     "Educator Workforce"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6831,7 +6831,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6846,7 +6846,7 @@
    "a": [
     "Governance & Local Control"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6861,7 +6861,7 @@
    "a": [
     "Special Populations"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6876,7 +6876,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "",
+   "i": "High",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6891,7 +6891,7 @@
    "a": [
     "Operations & Business"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6906,7 +6906,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6921,7 +6921,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6936,7 +6936,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6966,7 +6966,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
@@ -6981,7 +6981,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
