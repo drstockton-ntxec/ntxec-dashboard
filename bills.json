@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "preview": false,
  "bills": [
   {
@@ -2605,7 +2605,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -4956,6 +4956,98 @@
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4342015,
+   "b": "HB 1568",
+   "s": "90R",
+   "c": "Relating to the transfer for an athletic participation purpose of a student from the school district of the student's residence to another district.",
+   "a": [
+    "School Choice & Charters"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4342078,
+   "b": "HB 1569",
+   "s": "90R",
+   "c": "Relating to funding for full-day prekindergarten programs under the Foundation School Program.",
+   "a": [
+    "School Finance",
+    "Curriculum & Instruction"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4342079,
+   "b": "HB 1571",
+   "s": "90R",
+   "c": "Relating to the bilingual education allotment under the public school finance system.",
+   "a": [
+    "School Finance",
+    "Special Populations"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4342081,
+   "b": "HB 1572",
+   "s": "90R",
+   "c": "Relating to the use of average enrollment for purposes of the public school finance system.",
+   "a": [
+    "School Finance"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4342084,
+   "b": "HB 1577",
+   "s": "90R",
+   "c": "Relating to required provision of workers' compensation insurance coverage for employees of building and construction contractors and subcontractors.",
+   "a": [
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-21",
+   "l": "2026-12-21",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4342091,
+   "b": "HB 1583",
+   "s": "90R",
+   "c": "Relating to the use of facial coverings in law enforcement.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-21",
+   "l": "2026-12-21",
    "la": "Filed",
    "sm": false
   },
