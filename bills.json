@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "preview": false,
  "bills": [
   {
@@ -3387,7 +3387,7 @@
    "a": [
     "Governance & Local Control"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-12",
    "l": "2026-11-12",
@@ -3492,7 +3492,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-12",
    "l": "2026-11-12",
@@ -3646,7 +3646,7 @@
     "School Finance",
     "Property Taxes"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-12",
    "l": "2026-11-12",
@@ -3782,7 +3782,7 @@
    "a": [
     "School Safety"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-16",
    "l": "2026-11-16",
@@ -4967,7 +4967,7 @@
    "a": [
     "School Choice & Charters"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-21",
    "l": "2026-12-21",
@@ -4983,7 +4983,7 @@
     "School Finance",
     "Curriculum & Instruction"
    ],
-   "i": "",
+   "i": "High",
    "st": "introduced",
    "f": "2026-12-21",
    "l": "2026-12-21",
@@ -4999,7 +4999,7 @@
     "School Finance",
     "Special Populations"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-21",
    "l": "2026-12-21",
@@ -5014,7 +5014,7 @@
    "a": [
     "School Finance"
    ],
-   "i": "",
+   "i": "High",
    "st": "introduced",
    "f": "2026-12-21",
    "l": "2026-12-21",
@@ -5029,7 +5029,7 @@
    "a": [
     "Operations & Business"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-21",
    "l": "2026-12-21",
@@ -5044,10 +5044,86 @@
    "a": [
     "School Safety"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-21",
    "l": "2026-12-21",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4526959,
+   "b": "HB 1606",
+   "s": "90R",
+   "c": "Relating to providing free full-day prekindergarten for certain children.",
+   "a": [
+    "School Finance",
+    "Curriculum & Instruction"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4526960,
+   "b": "HB 1607",
+   "s": "90R",
+   "c": "Relating to the regulation of bleeding control stations in public schools.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4527048,
+   "b": "HB 1617",
+   "s": "90R",
+   "c": "Relating to the printing, shipping, and reproduction of open education resource instructional material for use by school districts.",
+   "a": [
+    "Curriculum & Instruction"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4527077,
+   "b": "HB 1619",
+   "s": "90R",
+   "c": "Relating to the limitation on increases in the appraised value of a residence homestead for ad valorem taxation.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-22",
+   "l": "2026-12-22",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4527116,
+   "b": "HB 1622",
+   "s": "90R",
+   "c": "Relating to reporting requirements regarding public school campus closures ordered by the commissioner of education and campus turnaround plans no longer required to be implemented.",
+   "a": [
+    "Accountability & Assessment"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-22",
+   "l": "2026-12-22",
    "la": "Filed",
    "sm": false
   },
@@ -5478,6 +5554,21 @@
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4527079,
+   "b": "HJR 94",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment to authorize the legislature to set a lower limit on the maximum appraised value of a residence homestead for ad valorem taxation.",
+   "a": [
+    "Property Taxes"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-22",
+   "l": "2026-12-22",
    "la": "Filed",
    "sm": false
   },
@@ -7032,6 +7123,21 @@
    "st": "introduced",
    "f": "2026-12-17",
    "l": "2026-12-17",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4527022,
+   "b": "SB 622",
+   "s": "90R",
+   "c": "Relating to the authority of a municipality to authorize the creation or expansion of a political subdivision in the corporate boundaries or extraterritorial jurisdiction of the municipality.",
+   "a": [
+    "Governance & Local Control"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-22",
+   "l": "2026-12-22",
    "la": "Filed",
    "sm": false
   },
