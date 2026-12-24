@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "preview": false,
  "bills": [
   {
@@ -4012,7 +4012,7 @@
     "School Safety",
     "Operations & Business"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-18",
    "l": "2026-11-18",
@@ -4182,7 +4182,7 @@
     "School Finance",
     "Operations & Business"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-30",
    "l": "2026-11-30",
@@ -4197,7 +4197,7 @@
    "a": [
     "Student Health & Discipline"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-30",
    "l": "2026-11-30",
@@ -4259,7 +4259,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-01",
    "l": "2026-12-01",
@@ -4396,7 +4396,7 @@
    "a": [
     "School Safety"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-02",
    "l": "2026-12-02",
@@ -4426,7 +4426,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-02",
    "l": "2026-12-02",
@@ -5060,7 +5060,7 @@
     "School Finance",
     "Curriculum & Instruction"
    ],
-   "i": "",
+   "i": "High",
    "st": "introduced",
    "f": "2026-12-22",
    "l": "2026-12-22",
@@ -5075,7 +5075,7 @@
    "a": [
     "School Safety"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-22",
    "l": "2026-12-22",
@@ -5090,7 +5090,7 @@
    "a": [
     "Curriculum & Instruction"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-22",
    "l": "2026-12-22",
@@ -5105,7 +5105,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-22",
    "l": "2026-12-22",
@@ -5120,7 +5120,7 @@
    "a": [
     "Accountability & Assessment"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-22",
    "l": "2026-12-22",
@@ -5414,7 +5414,7 @@
     "School Finance",
     "Property Taxes"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-12",
    "l": "2026-11-12",
@@ -5565,7 +5565,7 @@
    "a": [
     "Property Taxes"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-22",
    "l": "2026-12-22",
@@ -7134,7 +7134,7 @@
    "a": [
     "Governance & Local Control"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-22",
    "l": "2026-12-22",
