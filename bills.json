@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "preview": false,
  "bills": [
   {
@@ -6070,7 +6070,7 @@
    "a": [
     "School Finance"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-09",
    "l": "2026-11-09",
@@ -6388,7 +6388,7 @@
    "a": [
     "Bonds, Elections & Debt"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-13",
    "l": "2026-11-13",
@@ -6466,7 +6466,7 @@
     "Special Populations",
     "Student Health & Discipline"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-17",
    "l": "2026-11-17",
@@ -6513,7 +6513,7 @@
    "a": [
     "Curriculum & Instruction"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-18",
    "l": "2026-11-18",
@@ -6544,7 +6544,7 @@
     "School Finance",
     "Governance & Local Control"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-11-18",
    "l": "2026-11-18",
@@ -6786,7 +6786,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "Low",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-03",
    "l": "2026-12-03",
