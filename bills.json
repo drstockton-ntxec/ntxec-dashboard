@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "preview": false,
  "bills": [
   {
@@ -5124,6 +5124,127 @@
    "st": "introduced",
    "f": "2026-12-22",
    "l": "2026-12-22",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4714548,
+   "b": "HB 1627",
+   "s": "90R",
+   "c": "Relating to the disclosure of citizenship of a candidate for public office.",
+   "a": [
+    "Bonds, Elections & Debt"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-28",
+   "l": "2026-12-28",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4714551,
+   "b": "HB 1630",
+   "s": "90R",
+   "c": "Relating to prohibited governmental entity contracts with contractors sponsoring nonpermanent residents for employment; authorizing a civil penalty.",
+   "a": [
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-28",
+   "l": "2026-12-28",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4714552,
+   "b": "HB 1631",
+   "s": "90R",
+   "c": "Relating to a prohibition on certain hiring practices relating to nonpermanent residents who hold H-1B visas by certain companies that receive governmental contracts or financial benefits; authorizing civil penalties.",
+   "a": [
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-28",
+   "l": "2026-12-28",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4714908,
+   "b": "HB 1641",
+   "s": "90R",
+   "c": "Relating to the enforcement of the prohibition on passing a school bus using images and video from a school bus infraction detection system.",
+   "a": [
+    "School Safety",
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-28",
+   "l": "2026-12-28",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4714924,
+   "b": "HB 1644",
+   "s": "90R",
+   "c": "Relating to benefits paid by the Teacher Retirement System of Texas.",
+   "a": [
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-28",
+   "l": "2026-12-28",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4714933,
+   "b": "HB 1646",
+   "s": "90R",
+   "c": "Relating to policies on the recess period in public schools.",
+   "a": [
+    "Student Health & Discipline"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-28",
+   "l": "2026-12-28",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4714935,
+   "b": "HB 1648",
+   "s": "90R",
+   "c": "Relating to the use of personal leave during school holidays by certain school district employees.",
+   "a": [
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-28",
+   "l": "2026-12-28",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4714936,
+   "b": "HB 1649",
+   "s": "90R",
+   "c": "Relating to the payment of a fee for the administration of a bilingual education certificate examination.",
+   "a": [
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-28",
+   "l": "2026-12-28",
    "la": "Filed",
    "sm": false
   },
