@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "preview": false,
  "bills": [
   {
@@ -819,6 +819,7 @@
    "s": "90R",
    "c": "Relating to providing free full-day prekindergarten for certain children.",
    "a": [
+    "School Finance",
     "Curriculum & Instruction"
    ],
    "i": "High",
@@ -5135,7 +5136,7 @@
    "a": [
     "Bonds, Elections & Debt"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-28",
    "l": "2026-12-28",
@@ -5150,7 +5151,7 @@
    "a": [
     "Operations & Business"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-28",
    "l": "2026-12-28",
@@ -5165,7 +5166,7 @@
    "a": [
     "Operations & Business"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-28",
    "l": "2026-12-28",
@@ -5181,7 +5182,7 @@
     "School Safety",
     "Operations & Business"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-28",
    "l": "2026-12-28",
@@ -5196,7 +5197,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-28",
    "l": "2026-12-28",
@@ -5211,7 +5212,7 @@
    "a": [
     "Student Health & Discipline"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-28",
    "l": "2026-12-28",
@@ -5226,7 +5227,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-28",
    "l": "2026-12-28",
@@ -5241,10 +5242,115 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-28",
    "l": "2026-12-28",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4715045,
+   "b": "HB 1653",
+   "s": "90R",
+   "c": "Relating to an electronic filing system for and the public availability of information in reports of political contributions and expenditures.",
+   "a": [
+    "Bonds, Elections & Debt"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-29",
+   "l": "2026-12-29",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4715065,
+   "b": "HB 1655",
+   "s": "90R",
+   "c": "Relating to an independent state audit of the collection, transfer, disposition, and use of school district excess local revenue.",
+   "a": [
+    "School Finance"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-29",
+   "l": "2026-12-29",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4715176,
+   "b": "HB 1657",
+   "s": "90R",
+   "c": "Relating to requiring cultural inclusion as part of the social studies curriculum for public schools.",
+   "a": [
+    "Curriculum & Instruction"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-29",
+   "l": "2026-12-29",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4715177,
+   "b": "HB 1658",
+   "s": "90R",
+   "c": "Relating to creating abbreviated educator preparation programs for certification in marketing education and certification in health science technology education.",
+   "a": [
+    "Educator Workforce"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-29",
+   "l": "2026-12-29",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4715267,
+   "b": "HB 1660",
+   "s": "90R",
+   "c": "Relating to the rounding of cash payments made to or by a state agency or political subdivision of this state to the nearest zero or five cents.",
+   "a": [
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-29",
+   "l": "2026-12-29",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4715398,
+   "b": "HB 1662",
+   "s": "90R",
+   "c": "Relating to notice to local law enforcement of assault causing bodily injury that occurs on public or private school property or at school-sponsored or school-related activities.",
+   "a": [
+    "School Safety"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-29",
+   "l": "2026-12-29",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4715399,
+   "b": "HB 1663",
+   "s": "90R",
+   "c": "Relating to an exemption from the prohibition against certain vendors doing business with a school district.",
+   "a": [
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-29",
+   "l": "2026-12-29",
    "la": "Filed",
    "sm": false
   },
@@ -5694,6 +5800,21 @@
    "sm": false
   },
   {
+   "id": 4715268,
+   "b": "HJR 96",
+   "s": "90R",
+   "c": "Proposing a constitutional amendment to authorize the rounding of cash payments made to or by this state or a political subdivision of this state to the nearest zero or five cents.",
+   "a": [
+    "Operations & Business"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-29",
+   "l": "2026-12-29",
+   "la": "Filed",
+   "sm": false
+  },
+  {
    "id": 4074442,
    "b": "SB 36",
    "s": "90R",
@@ -5714,6 +5835,7 @@
    "s": "90R",
    "c": "Relating to providing free full-day prekindergarten for certain children.",
    "a": [
+    "School Finance",
     "Curriculum & Instruction"
    ],
    "i": "High",
