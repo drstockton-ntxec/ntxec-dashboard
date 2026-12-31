@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "preview": false,
  "bills": [
   {
@@ -5257,7 +5257,7 @@
    "a": [
     "Bonds, Elections & Debt"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-29",
    "l": "2026-12-29",
@@ -5272,7 +5272,7 @@
    "a": [
     "School Finance"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-29",
    "l": "2026-12-29",
@@ -5287,7 +5287,7 @@
    "a": [
     "Curriculum & Instruction"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-29",
    "l": "2026-12-29",
@@ -5302,7 +5302,7 @@
    "a": [
     "Educator Workforce"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-29",
    "l": "2026-12-29",
@@ -5317,7 +5317,7 @@
    "a": [
     "Operations & Business"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-29",
    "l": "2026-12-29",
@@ -5332,7 +5332,7 @@
    "a": [
     "School Safety"
    ],
-   "i": "",
+   "i": "Medium",
    "st": "introduced",
    "f": "2026-12-29",
    "l": "2026-12-29",
@@ -5347,10 +5347,25 @@
    "a": [
     "Operations & Business"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-29",
    "l": "2026-12-29",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4715579,
+   "b": "HB 1664",
+   "s": "90R",
+   "c": "Relating to a duty to contract for election services furnished for an election held on the first Saturday in May in an even-numbered year.",
+   "a": [
+    "Bonds, Elections & Debt"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-30",
+   "l": "2026-12-30",
    "la": "Filed",
    "sm": false
   },
@@ -5807,7 +5822,7 @@
    "a": [
     "Operations & Business"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-29",
    "l": "2026-12-29",
