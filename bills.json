@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "preview": false,
  "bills": [
   {
@@ -5362,10 +5362,26 @@
    "a": [
     "Bonds, Elections & Debt"
    ],
-   "i": "",
+   "i": "Low",
    "st": "introduced",
    "f": "2026-12-30",
    "l": "2026-12-30",
+   "la": "Filed",
+   "sm": false
+  },
+  {
+   "id": 4715918,
+   "b": "HB 1670",
+   "s": "90R",
+   "c": "Relating to disclosure and reporting requirements for the education savings account program.",
+   "a": [
+    "Special Populations",
+    "School Choice & Charters"
+   ],
+   "i": "",
+   "st": "introduced",
+   "f": "2026-12-31",
+   "l": "2026-12-31",
    "la": "Filed",
    "sm": false
   },
